@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pocket Critter Box</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Pocket Critter Box</h1>
+      <p class="tagline">Give it a shake. Every box hides a one-of-a-kind critter.</p>
+    </header>
+
+    <main>
+      <section id="stage" class="stage">
+        <div id="box" class="box" role="button" tabindex="0" aria-label="Surprise box">
+          <div class="box-lid"></div>
+          <div class="box-body">
+            <span class="box-mark">?</span>
+          </div>
+        </div>
+
+        <div id="reveal" class="reveal" aria-live="polite">
+          <div id="critter-art" class="critter-art"></div>
+          <h2 id="critter-name" class="critter-name"></h2>
+          <span id="critter-rarity" class="rarity-badge"></span>
+        </div>
+
+        <button id="open-btn" class="open-btn">Open the box</button>
+      </section>
+
+      <section class="collection">
+        <h3>Your shelf <span class="count-wrap">(<span id="count">0</span>)</span></h3>
+        <p id="shelf-empty" class="shelf-empty">No critters yet — open a box to start your collection.</p>
+        <div id="shelf" class="shelf"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p><em>sors</em> — a random draw of fate. Good luck out there.</p>
+    </footer>
+
+    <script src="critter.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
